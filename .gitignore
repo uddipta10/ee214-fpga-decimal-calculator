@@ -1,0 +1,14 @@
+# Quartus / ModelSim build output
+db/
+incremental_db/
+output_files/
+simulation/
+rtl_work/
+*.bak
+*.bak1
+*.qws
+*.svf
+*.wlf
+*.vho
+*.sft
+*.xrf
